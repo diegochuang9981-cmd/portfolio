@@ -1,0 +1,54 @@
+{
+  "techSkills": [
+    {
+      "name": "HTML",
+      "pct": 70,
+      "label": "熟悉 70%",
+      "color": "bg-success"
+    },
+    {
+      "name": "C++",
+      "pct": 60,
+      "label": "練習中 60%",
+      "color": "bg-primary"
+    },
+    {
+      "name": "Bootstrap 5",
+      "pct": 40,
+      "label": "剛開始 40%",
+      "color": "bg-secondary"
+    },
+    {
+      "name": "JavaScript",
+      "pct": 30,
+      "label": "剛接觸 30%",
+      "color": "bg-info"
+    }
+  ],
+  "lifeSkills": [
+    {
+      "name": "Canva",
+      "pct": 70,
+      "label": "熟悉 70%",
+      "color": "bg-primary"
+    },
+    {
+      "name": "煮飯",
+      "pct": 40,
+      "label": "剛開始 40%",
+      "color": "bg-warning"
+    },
+    {
+      "name": "中文打字速度",
+      "pct": 75,
+      "label": "熟練 75%",
+      "color": "bg-info"
+    },
+    {
+      "name": "Gemini 使用",
+      "pct": 90,
+      "label": "熟練 80%",
+      "color": "bg-success"
+    }
+  ]
+}
